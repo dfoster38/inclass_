@@ -1,0 +1,62 @@
+// code 1 //
+START
+PROMPT user for a phrase
+STORE input in variable phrase
+CONVERT phrase to uppercase using built-in function
+PRINT the uppercase phrase
+END
+// code 2 //
+START
+PROMPT user for first number
+STORE input in number1
+PROMPT user for second number
+STORE input in number2
+CALCULATE sum = number1 + number2
+PRINT sum
+END
+// code 3 //
+START
+SET sum = 0
+SET keepGoing = "Y"
+
+WHILE keepGoing == "Y"
+PROMPT user for a number
+ADD number to sum
+PROMPT "Another number? (Y/N)"
+STORE input in keepGoing
+END WHILE
+
+PRINT sum
+END
+// code 4 //
+START
+SET playAgain = "Y"
+
+WHILE playAgain == "Y"
+PROMPT user for a maximum number
+STORE input in maxNum
+GENERATE random number between 0 and maxNum
+PRINT random number
+PROMPT "New Number (Y/N)?"
+STORE input in playAgain
+END WHILE
+END 
+// code 5 //
+START
+SET leftCount = 0
+SET rightCount = 0
+
+REPEAT 10 TIMES
+GENERATE random number
+IF random number % 2 == 0
+PRINT "RIGHT"
+INCREASE rightCount by 1
+ELSE
+PRINT "LEFT"
+INCREASE leftCount by 1
+END IF
+END REPEAT
+
+PRINT "Left: " + leftCount
+PRINT "Right: " + rightCount
+END
